@@ -4,13 +4,13 @@
 
 ![Four of the 36 illustrations: Punjab, Kerala, Ladakh and West Bengal](preview.jpg)
 
-**Browse the gallery:** https://nitishmehta.in/indiagraphic
+**Browse the gallery:** https://nitishmehta.in/indiagraphics
 
 ## Download
 
 | What | Link | Size |
 |---|---|---|
-| All 36 images in one ZIP | [indiagraphic-all.zip](https://github.com/nitish-mehta/indiagraphics/releases/latest/download/indiagraphic-all.zip) | about 350 MB |
+| All 36 images in one ZIP | [indiagraphics-all.zip](https://github.com/nitish-mehta/indiagraphics/releases/latest/download/indiagraphics-all.zip) | about 350 MB |
 | A single image | Click any picture below, or pick a file from the [latest release](https://github.com/nitish-mehta/indiagraphics/releases/latest) | about 10 MB each |
 
 Every image is a 2688 x 1520 PNG (16:9) with a small name caption in the bottom-left corner.
